@@ -1,0 +1,3 @@
+Open the notebook in Google Colab and run all cells. It downloads the CSV if absent. For offline use keep housing.csv beside it. Tested with scikit-learn 1.8.0, pandas 2.2.3, numpy and matplotlib. Run the last cell to regenerate the pickle in your environment. Only load trusted pickles.
+All numeric reduced MAE by $11,181 per block group. The model explains 61.4% of holdout variation.
+Points below the diagonal show underprediction. Many expensive areas fall below it.
